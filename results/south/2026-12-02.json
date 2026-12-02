@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "fetchedAt": "2026-12-02T09:25:37.753Z",
+  "region": "Miền Nam",
+  "results": [
+    {
+      "id": "2026-12-02-(Tự động cập nhật)",
+      "date": "2026-12-02",
+      "province": "(Tự động cập nhật)",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "",
+        "firstPrize": "",
+        "secondPrize": [],
+        "thirdPrize": [],
+        "fourthPrize": [
+          "32256",
+          "32432",
+          "74886",
+          "...",
+          "...",
+          "...",
+          "..."
+        ],
+        "fifthPrize": [
+          "5182"
+        ],
+        "sixthPrize": [
+          "5762",
+          "0536",
+          "7831"
+        ],
+        "seventhPrize": [
+          "856"
+        ],
+        "eighthPrize": [
+          "39"
+        ]
+      }
+    }
+  ]
+}
