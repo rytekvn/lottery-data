@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20T16:19:31.906Z",
+  "region": "Miền Nam",
+  "results": [
+    {
+      "id": "2026-12-20-Kiên Giang",
+      "date": "2026-12-20",
+      "province": "Kiên Giang",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "412735",
+        "firstPrize": "14510",
+        "secondPrize": [
+          "60843"
+        ],
+        "thirdPrize": [
+          "47453",
+          "93778"
+        ],
+        "fourthPrize": [
+          "89937",
+          "11055",
+          "20657",
+          "72268",
+          "35502",
+          "03658",
+          "85222"
+        ],
+        "fifthPrize": [
+          "9215"
+        ],
+        "sixthPrize": [
+          "3419",
+          "3380",
+          "1863"
+        ],
+        "seventhPrize": [
+          "374"
+        ],
+        "eighthPrize": [
+          "80"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-Lâm Đồng",
+      "date": "2026-12-20",
+      "province": "Lâm Đồng",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "437494",
+        "firstPrize": "08629",
+        "secondPrize": [
+          "77722"
+        ],
+        "thirdPrize": [
+          "80852",
+          "92273"
+        ],
+        "fourthPrize": [
+          "39385",
+          "38493",
+          "28576",
+          "79611",
+          "83379",
+          "13805",
+          "06944"
+        ],
+        "fifthPrize": [
+          "9959"
+        ],
+        "sixthPrize": [
+          "8640",
+          "1793",
+          "6495"
+        ],
+        "seventhPrize": [
+          "313"
+        ],
+        "eighthPrize": [
+          "66"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-Tiền Giang",
+      "date": "2026-12-20",
+      "province": "Tiền Giang",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "889711",
+        "firstPrize": "08323",
+        "secondPrize": [
+          "53748"
+        ],
+        "thirdPrize": [
+          "20353",
+          "09127"
+        ],
+        "fourthPrize": [
+          "75305",
+          "04884",
+          "47645",
+          "46589",
+          "13816",
+          "84445",
+          "30238"
+        ],
+        "fifthPrize": [
+          "1195"
+        ],
+        "sixthPrize": [
+          "8867",
+          "9474",
+          "7617"
+        ],
+        "seventhPrize": [
+          "882"
+        ],
+        "eighthPrize": [
+          "72"
+        ]
+      }
+    }
+  ]
+}
