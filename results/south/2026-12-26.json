@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T16:58:35.751Z",
+  "region": "Miền Nam",
+  "results": [
+    {
+      "id": "2026-12-26-Bình Phước",
+      "date": "2026-12-26",
+      "province": "Bình Phước",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "664730",
+        "firstPrize": "09667",
+        "secondPrize": [
+          "20446"
+        ],
+        "thirdPrize": [
+          "44974",
+          "57251"
+        ],
+        "fourthPrize": [
+          "09905",
+          "52607",
+          "85222",
+          "94156",
+          "83273",
+          "68479",
+          "29297"
+        ],
+        "fifthPrize": [
+          "2156"
+        ],
+        "sixthPrize": [
+          "6192",
+          "9412",
+          "0557"
+        ],
+        "seventhPrize": [
+          "445"
+        ],
+        "eighthPrize": [
+          "79"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-Hồ Chí Minh",
+      "date": "2026-12-26",
+      "province": "Hồ Chí Minh",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "439525",
+        "firstPrize": "26044",
+        "secondPrize": [
+          "47966"
+        ],
+        "thirdPrize": [
+          "90788",
+          "77087"
+        ],
+        "fourthPrize": [
+          "26617",
+          "91181",
+          "81435",
+          "93566",
+          "86759",
+          "88946",
+          "55425"
+        ],
+        "fifthPrize": [
+          "2871"
+        ],
+        "sixthPrize": [
+          "7401",
+          "3321",
+          "1644"
+        ],
+        "seventhPrize": [
+          "002"
+        ],
+        "eighthPrize": [
+          "23"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-Hậu Giang",
+      "date": "2026-12-26",
+      "province": "Hậu Giang",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "339761",
+        "firstPrize": "19301",
+        "secondPrize": [
+          "51353"
+        ],
+        "thirdPrize": [
+          "94039",
+          "59110"
+        ],
+        "fourthPrize": [
+          "65142",
+          "12170",
+          "23542",
+          "21993",
+          "65328",
+          "28462",
+          "38495"
+        ],
+        "fifthPrize": [
+          "1850"
+        ],
+        "sixthPrize": [
+          "2379",
+          "1550",
+          "8852"
+        ],
+        "seventhPrize": [
+          "348"
+        ],
+        "eighthPrize": [
+          "37"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-Long An",
+      "date": "2026-12-26",
+      "province": "Long An",
+      "region": "Miền Nam",
+      "prizes": {
+        "specialPrize": "537345",
+        "firstPrize": "51917",
+        "secondPrize": [
+          "98822"
+        ],
+        "thirdPrize": [
+          "61970",
+          "11082"
+        ],
+        "fourthPrize": [
+          "61906",
+          "45903",
+          "50731",
+          "26359",
+          "92817",
+          "92764",
+          "94242"
+        ],
+        "fifthPrize": [
+          "1764"
+        ],
+        "sixthPrize": [
+          "2101",
+          "7107",
+          "7942"
+        ],
+        "seventhPrize": [
+          "577"
+        ],
+        "eighthPrize": [
+          "51"
+        ]
+      }
+    }
+  ]
+}
